@@ -1,0 +1,51 @@
+# Node modules
+node_modules/
+
+# Rollup bundle analysis
+bundle-analysis.html
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+jspm_packages/
+
+# Build output
+dist/
+
+# Playwright test output
+test/report/
+test/artifacts/
+
+# IDE files
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.local
+*.local.*
+
+# Miscellaneous
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Qlik Deployment and Nebula.js generated files
+*-ext/
+*.zip
+
+# Sandbox
+# .sandbox/ - Personal developer work area for notes, scratch files, and references.
+#             Not a build artifact. Treated as read-only by the context system;
+#             edit only when explicitly instructed.
+.sandbox/

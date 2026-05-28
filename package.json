@@ -1,0 +1,73 @@
+{
+  "name": "qs-ext-dynamic-chart",
+  "description": "Qlik Sense extension which is providing dynamic charting capabilities.",
+  "keywords": [
+    "qlik",
+    "qlik-sense",
+    "extension",
+    "nebula",
+    "playwright",
+    "template",
+    "component-system",
+    "ui-templates"
+  ],
+  "version": "1.0.0",
+  "type": "module",
+  "license": "SEE LICENSE IN license.txt",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexcolo/qs-ext-dynamic-chart.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alexcolo/qs-ext-dynamic-chart/issues"
+  },
+  "homepage": "https://github.com/alexcolo/qs-ext-dynamic-chart#readme",
+  "contributors": [
+    {
+      "name": "Qlik Professional Services"
+    },
+    {
+      "name": "Alex Colombo",
+      "email": "alex.colombo@qlik.com"
+    }
+  ],
+  "scripts": {
+    "prepare": "husky",
+    "lint": "eslint -c eslint.config.mjs src test",
+    "lint-staged": "lint-staged",
+    "build": "nebula build",
+    "serve": "nebula serve",
+    "test": "playwright test",
+    "serve:report": "playwright show-report test/report",
+    "package": "nebula sense --meta src/meta.json"
+  },
+  "engines": {
+    "node": ">=24.5.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@nebula.js/cli": "^7.0.1",
+    "@nebula.js/cli-build": "^7.0.1",
+    "@nebula.js/cli-sense": "^7.0.1",
+    "@nebula.js/cli-serve": "^7.0.1",
+    "@playwright/test": "^1.60.0",
+    "dotenv": "^17.4.2",
+    "eslint": "^10.4.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.5",
+    "prettier": "^3.8.3"
+  },
+  "peerDependencies": {
+    "@nebula.js/stardust": "^7.0.1"
+  },
+  "lint-staged": {
+    "*.{js,jsx,mjs,cjs}": [
+      "eslint -c eslint.config.mjs --fix"
+    ]
+  },
+  "files": [
+    "dist"
+  ],
+  "main": "dist/qs-ext-jump-start.js",
+  "module": "dist/qs-ext-jump-start.esm.js"
+}
