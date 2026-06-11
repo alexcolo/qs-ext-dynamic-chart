@@ -55,7 +55,7 @@
     "eslint": "^10.4.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.0.5",
-    "prettier": "^3.8.3"
+    "prettier": "^3.8.4"
   },
   "peerDependencies": {
     "@nebula.js/stardust": "^7.0.1"
